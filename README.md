@@ -1,4 +1,4 @@
-# 🎟️ Lucky Draw System – C++
+# 🎟️ Lucky Draw Game – C++
 
 ## 📌 Project Overview
 

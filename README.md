@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-This is a simple **C++ Lucky Draw System** based on functions with parameters and return values.
+This is a simple **C++ Lucky Draw Game** based on functions with parameters and return values.
 
 The program simulates purchasing a lucky draw ticket. Based on the amount paid by the user, the program generates a PIN. The generated PIN is then passed to another function to check whether the user has won the lucky draw.
 
